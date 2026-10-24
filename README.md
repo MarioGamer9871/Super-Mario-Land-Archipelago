@@ -6,8 +6,10 @@ How to use:
 
 2. Generate a yaml and start a multiworld
 
-3. Open a "1.0" or "1.1 (Rev 1)" rom (Other versions may work but have not been tested) of Super Mario Land using the Bizhawk Emulator
+3. Download your ".apsml" patch file from the website
 
-4. Drag and drop "connector_bizhawk_generic.lua" found in "archipelago/data/lua" onto the emulator window (NOTE: if you are using the Heartsanity option you must download and use the "Heartsanity.lua" file along with the bizhawk connector)
+4. Open archipelago and select "Open Patch"
 
-5. Open the Archipelago Bizhawk Client and connect to a slot
+5. After selecting the paths for the original rom file and your bizhawk application, the game should start automatically
+
+6. Enter the server address and port into the bizhawk client and connect to a slot
