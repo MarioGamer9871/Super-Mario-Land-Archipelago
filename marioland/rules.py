@@ -48,6 +48,8 @@ def set_rules(world):
     if world.options.vehicle_setting:
         for location_name in [
             "2-3 Clear",
+            "2-3 1UP Heart",
+            "2-3 Bonus Game"
         ]:
             location = world.get_location(location_name)
  
@@ -61,6 +63,7 @@ def set_rules(world):
     if world.options.vehicle_setting:
         for location_name in [
             "4-3 Clear",
+            "4-3 1UP Heart"
         ]:
             location = world.get_location(location_name)
  

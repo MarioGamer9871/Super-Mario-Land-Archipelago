@@ -38,7 +38,7 @@ class BonusGameChecks(Toggle):
 
 class Heartsanity(Toggle):
     """
-    Adds each 1UP Heart as a location, NOTE: THIS REQUIRES AN EXTRA LUA SCRIPT IN ORDER TO WORK. SEE README FOR MORE INFO
+    Adds each 1UP Heart as a location
     """
     display_name = "Heartsanity"
 
